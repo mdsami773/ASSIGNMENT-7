@@ -1,0 +1,68 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+
+}
+body{
+    display: grid;
+    gap: 10px;
+    grid-template-columns:33% 33% 33%;
+    grid-template-rows: 20% 20% 20% 20% 20%;
+    /* grid-template-columns:30% 30% 30%; */
+    grid-template-areas: "nav nav nav  " 
+                         "card1 card2 card3"  
+                         "card4 card5 card6"    
+                         "card7 card8 card8"
+                         "sami sami sami "
+    
+    
+    ;
+
+}
+nav{
+    grid-area: nav;
+    background-color: violet;
+   
+}
+.card1{
+    grid-area: card1;
+background-color: aqua;
+}
+.card2{
+      grid-area: card2;
+    background-color: brown;
+}
+.card3{
+      grid-area: card3;
+background-color: black;
+}
+.card4{
+      grid-area: card4;
+background-color: darkcyan;
+}
+.card5{
+      grid-area: card5;
+    background-color: yellow;
+}
+.card6{
+      grid-area: card6;
+background-color: aquamarine;
+}
+.card7{
+      grid-area: card7;
+    background-color:darkgrey ;
+
+}
+.card8{
+      grid-area: card8;
+background-color: hotpink;
+}
+footer{
+    grid-area: sami;
+    background-color: forestgreen;
+}
